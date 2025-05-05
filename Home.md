@@ -132,3 +132,82 @@ curl -X POST http://localhost:5000/api/items \
 ---
 
 
+## 🧾 **Basic `curl` Cheat Sheet**
+
+### 📥 GET request (default)
+
+```bash
+curl https://example.com
+```
+
+### 📤 POST request (send form data)
+
+```bash
+curl -X POST -d "username=lucy&password=1234" https://example.com/login
+```
+
+### 📤 POST JSON data
+
+```bash
+curl -X POST -H "Content-Type: application/json" \
+-d '{"word": "挑む", "meaning": "to challenge"}' \
+https://api.example.com/vocab
+```
+
+### 🧾 GET with headers
+
+```bash
+curl -H "Authorization: Bearer YOUR_TOKEN" https://api.example.com/data
+```
+
+### 📎 Upload a file
+
+```bash
+curl -F "file=@path/to/file.jpg" https://example.com/upload
+```
+
+### 💾 Save output to a file
+
+```bash
+curl -o output.html https://example.com
+```
+
+### 💡 Follow redirects
+
+```bash
+curl -L https://example.com
+```
+
+### 🛠 Debug / show full request and response
+
+```bash
+curl -v https://example.com
+```
+
+### 🧠 See only headers
+
+```bash
+curl -I https://example.com
+```
+
+---
+
+## 🔐 Auth Examples
+
+### Basic Auth
+
+```bash
+curl -u username:password https://example.com
+```
+
+---
+
+## 🧪 Test Local Backend (Example)
+
+```bash
+curl http://localhost:8000/api/items
+```
+
+---
+
+
